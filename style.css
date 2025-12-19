@@ -1,0 +1,386 @@
+/*This is a good practise and should be applied to your every project*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.5;
+    color: #333;
+    background-color: #fdfdfd;
+}
+
+.top {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 22px;
+}
+
+header {
+    background-color: teal;
+    color: white;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    /*remove the circle of list*/
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    /*remove underline*/
+    font-weight: 400;
+}
+
+/* nav li:hover will not show the color*/
+nav a:hover {
+    color: yellow;
+
+}
+#home{
+    position:relative;
+    height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-align:center;
+    overflow:hidden;
+
+}
+.video{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:1;
+}
+.overlay{
+ position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0, 0, 0, 0.5);;
+    z-index:2;   
+}
+.home-content{
+    position:relative;
+    z-index:3;
+    max-width:800px;
+    text-align:center;
+}
+.home-content h2{
+    font-size:3.2rem;
+    margin-bottom:10px;
+    padding-bottom:-13px;
+
+}
+.home-content p{
+    margin-bottom:15px;
+    font-size:1.5rem;
+    padding-bottom:16px;
+}
+.home-content .btn{
+    background:yellow;
+    color:black;
+    padding:12px 25px;
+    border-radius:5px;
+    font-weight:600;
+    text-decoration:none;
+    transition:0.3s;
+}
+#destination{
+  padding:60px 20px;
+  background:black;
+}
+
+.box{
+  max-width:1200px;
+  margin:auto;
+}
+
+#destination-heading{
+  font-size:32px;
+  font-weight:600;
+  color:#facc15;
+  text-align:center;
+  margin-bottom:40px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+  gap:30px;
+  
+}
+
+.grid article{
+  background:#020617;
+  border-radius:15px;
+  overflow:hidden;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,0.4);
+  transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid article:hover{
+  transform:translateY(-8px);
+  box-shadow:0 15px 35px rgba(250,204,21,0.4);
+}
+
+.grid img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  display:block;
+}
+
+.grid h3{
+  font-size:18px;
+  font-weight:500;
+  color:#e5e7eb;
+  padding:15px 0;
+}
+.grid button{
+    padding:10px 24px;
+    font-size:14px;
+    border:none;
+    border-radius:8px;
+    background:#facc15;
+    color:#020617;
+    cursor:pointer;
+    margin-bottom:20px;
+}
+
+.grid button:hover{
+  background:#fde047;
+  transform:translateY(-2px);
+  box-shadow:0 6px 15px rgba(250,204,21,0.5);
+}
+
+.grid button:active{
+  transform:translateY(1px);
+  box-shadow:0 3px 8px rgba(250,204,21,0.4);
+}
+#testimonials{
+  padding:70px 20px;
+  background:#f8fafc;
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+}
+
+#testimonials-heading{
+  font-size:32px;
+  font-weight:600;
+  text-align:center;
+  color:#0f172a;
+  margin-bottom:50px;
+}
+
+.testimonials-slider{
+  overflow:hidden;
+}
+
+.testimonials-track{
+  display:flex;
+  gap:30px;
+  animation:slide 15s infinite linear;
+}
+
+.testimonial{
+  min-width:350px;
+  background:#ffffff;
+  padding:30px;
+  border-radius:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  text-align:center;
+}
+
+.testimonial i{
+  color:#facc15;
+  font-size:26px;
+}
+
+.testimonial p{
+  font-size:16px;
+  line-height:1.6;
+  color:#334155;
+  margin:15px 0;
+}
+
+.stars{
+  color:#facc15;
+  font-size:18px;
+  letter-spacing:2px;
+  margin-bottom:10px;
+}
+
+.testimonial h4{
+  font-size:15px;
+  font-weight:600;
+  color:#0f172a;
+}
+
+@keyframes slide{
+  0%{ transform:translateX(0); }
+  33%{ transform:translateX(-380px); }
+  66%{ transform:translateX(-760px); }
+  100%{ transform:translateX(0); }
+}
+#bookings{
+  padding:70px 20px;
+  background:#f8fafc;
+}
+
+#bookings h2{
+  text-align:center;
+  font-size:32px;
+  font-weight:600;
+  color:#0f172a;
+  margin-bottom:40px;
+}
+
+#bookings form{
+  max-width:600px;
+  margin:auto;
+  background:#ffffff;
+  padding:40px;
+  border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+  display:grid;
+  gap:20px;
+}
+
+.form-group{
+  display:flex;
+  flex-direction:column;
+  margin-top:-20px;
+}
+
+.form-group label{
+  font-size:14px;
+  font-weight:500;
+  color:#334155;
+  margin-bottom:6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+  padding:12px 14px;
+  font-size:15px;
+  border:1px solid #cbd5f5;
+  border-radius:8px;
+  outline:none;
+  transition:border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+  border-color:#facc15;
+  box-shadow:0 0 0 3px rgba(250,204,21,0.3);
+}
+
+#bookings button{
+  margin-top:10px;
+  padding:14px;
+  font-size:16px;
+  font-weight:600;
+  border:none;
+  border-radius:10px;
+  background:#facc15;
+  color:#020617;
+  cursor:pointer;
+  transition:background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#bookings button:hover{
+  background:#fde047;
+  transform:translateY(-2px);
+  box-shadow:0 6px 18px rgba(250,204,21,0.5);
+}
+
+#bookings button:active{
+  transform:translateY(1px);
+  box-shadow:0 3px 10px rgba(250,204,21,0.4);
+}
+section #destination{
+  background:white;
+}
+
+.form-group select{
+  padding:8px 10px;
+  font-size:14px;
+  height:10px;
+}
+#footer{
+  background:#0f172a;
+  color:#e5e7eb;
+  padding:60px 20px 20px;
+}
+
+.footer-container{
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:start;
+}
+
+.footer-info h2{
+  font-size:26px;
+  font-weight:600;
+  color:#facc15;
+  margin-bottom:15px;
+}
+
+.footer-info p{
+  font-size:15px;
+  line-height:1.6;
+  margin-bottom:8px;
+}
+
+.footer-map iframe{
+  width:100%;
+  height:260px;
+  border:0;
+  border-radius:12px;
+}
+
+.footer-bottom{
+  margin-top:40px;
+  text-align:center;
+  font-size:14px;
+  color:#cbd5f5;
+  border-top:1px solid rgba(255,255,255,0.1);
+  padding-top:15px;
+}
+
+@media(max-width:768px){
+  .footer-container{
+    grid-template-columns:1fr;
+  }
+}

@@ -1,0 +1,28 @@
+1.We use # in href when we want to refer to the segement to same page..
+2.Font awesome is use for choosing icons 
+3.box-sizing defines how the total width and height of an element are calculated in the CSS box model.
+4.border-box is preferred because it includes padding and border within the element’s dimensions, making layouts predictable and easier to manage otheriwse by default then we add content +margin+padding.
+5.line-height is a CSS property that controls the vertical space between lines of text.
+6.margin: 0 auto; do?:It horizontally centers a block-level element inside its parent container.
+7.Types of position:
+a) Static:Normal position; the element stays where it naturally comes on the page.
+b) Relative:The element moves a little from its own place but still keeps its space.
+c) Absolute:The element moves freely and does not keep its original space.
+d) Fixed:The element stays stuck at one place on the screen even when you scroll.
+e) Sticky:The element scrolls normally, then sticks to the screen at a certain point.
+8.top: 0 puts the element at the top edge of its allowed area.
+9.pexels for free video and image.
+10.article is a semantic tag to define self contained part within a webpage.
+11.CSS Grid is a two-dimensional layout system in CSS.
+It allows you to place elements in rows and columns at the same time.
+Unlike Flexbox (one direction), Grid controls:
+Horizontal (columns)
+Vertical (rows)
+It is best used for
+Card layouts,Image galleries,Dashboards..
+12.Learn grid functions and move ...minimax,etc fro the style section of popular destinations
+13.For testimonials we will be using blockquote for quotations instead of articles.
+14.@keyframes defines how an element should move or change over time during an animation.
+Here, it is used to move testimonials horizontally.
+15.read aout iframes and its properties
+16.media attribute in css.
